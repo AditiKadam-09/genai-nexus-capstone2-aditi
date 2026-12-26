@@ -1,0 +1,1 @@
+"""MCP server that wraps the Veldra operations backend (data/backend.py)."""
