@@ -205,7 +205,7 @@ eval/
 
 ## 🎥 Demo video
 
-ADD LINK
+[demo video link](https://drive.google.com/file/d/1S6qavyifY8LMgqflFMVPw0XNLozi-dpr/view?usp=sharing)
 
 ---
 
